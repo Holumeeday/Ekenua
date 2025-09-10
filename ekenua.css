@@ -108,7 +108,7 @@ body {
 }
 
 .navbar-brand img {
-    height: 40px; /* Adjust your logo height */
+    height: 102px; /* Adjust your logo height */
 }
 
 /* Navbar toggler (hamburger) styles */
@@ -599,6 +599,11 @@ body {
     .service-description {
         font-size: 0.9rem;
     }
+
+    .owner{
+        margin-top: 20px;
+    }
+    
 }
 
 @media (max-width: 767.98px) {
